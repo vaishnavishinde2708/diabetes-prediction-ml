@@ -1,0 +1,11 @@
+Model,Features,Accuracy (%),Diabetes Recall (%),Diabetes F1-score,ROC-AUC
+Logistic Regression,5 Features,72.08,51.85,0.566,0.7959
+SVM,5 Features,72.73,48.15,0.553,0.8057
+Random Forest,5 Features,73.38,55.56,0.594,0.8145
+Decision Tree,5 Features,76.62,74.07,0.69,0.7943
+KNN,5 Features,71.43,50.0,0.551,0.7871
+Logistic Regression,8 Features,70.78,50.0,0.545,0.813
+SVM,8 Features,74.03,55.56,0.6,0.7964
+Random Forest,8 Features,77.92,59.26,0.653,0.8192
+Decision Tree,8 Features,77.27,75.93,0.701,0.7992
+KNN,8 Features,75.32,61.11,0.635,0.7886

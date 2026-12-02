@@ -1,0 +1,6 @@
+Model,Mean Accuracy (%),Accuracy SD (%),Mean Diabetes Recall (%),Mean F1-score,Mean ROC-AUC
+Logistic Regression,76.82,2.01,57.09,0.633,0.8303
+SVM,76.95,2.69,54.46,0.621,0.8255
+Random Forest,77.07,2.72,63.03,0.657,0.8209
+Decision Tree,73.3,4.19,59.32,0.607,0.7859
+KNN,72.52,2.94,55.97,0.588,0.7768

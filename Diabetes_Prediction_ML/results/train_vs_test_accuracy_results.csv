@@ -1,0 +1,11 @@
+Model,Features,Training Accuracy (%),Testing Accuracy (%),Train-Test Gap (%)
+Logistic Regression,5 Features,78.5,72.08,6.42
+SVM,5 Features,81.92,72.73,9.19
+Random Forest,5 Features,100.0,74.03,25.97
+Decision Tree,5 Features,79.8,76.62,3.18
+KNN,5 Features,82.9,70.78,12.12
+Logistic Regression,8 Features,79.64,70.78,8.86
+SVM,8 Features,84.04,74.03,10.01
+Random Forest,8 Features,100.0,76.62,23.38
+Decision Tree,8 Features,80.13,77.27,2.86
+KNN,8 Features,82.9,75.32,7.57
